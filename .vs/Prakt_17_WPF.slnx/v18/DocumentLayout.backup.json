@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0410\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\Prakt_17_WPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1A267DB-70BA-416C-8470-AFBD2B73B1B0}|Prakt_17_WPF\\Prakt_17_WPF.csproj|c:\\users\\dashi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0430\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\prakt_17_wpf\\prakt_17_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F1A267DB-70BA-416C-8470-AFBD2B73B1B0}|Prakt_17_WPF\\Prakt_17_WPF.csproj|solutionrelative:prakt_17_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1A267DB-70BA-416C-8470-AFBD2B73B1B0}|Prakt_17_WPF\\Prakt_17_WPF.csproj|c:\\users\\dashi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0430\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\prakt_17_wpf\\prakt_17_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1A267DB-70BA-416C-8470-AFBD2B73B1B0}|Prakt_17_WPF\\Prakt_17_WPF.csproj|solutionrelative:prakt_17_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1A267DB-70BA-416C-8470-AFBD2B73B1B0}|Prakt_17_WPF\\Prakt_17_WPF.csproj|c:\\users\\dashi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0430\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\prakt_17_wpf\\prakt_17_wpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1A267DB-70BA-416C-8470-AFBD2B73B1B0}|Prakt_17_WPF\\Prakt_17_WPF.csproj|solutionrelative:prakt_17_wpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0410\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\Prakt_17_WPF\\Prakt_17_WPF\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Prakt_17_WPF\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0410\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\Prakt_17_WPF\\Prakt_17_WPF\\AssemblyInfo.cs",
+              "RelativeToolTip": "Prakt_17_WPF\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:45:04.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0410\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\Prakt_17_WPF\\Prakt_17_WPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Prakt_17_WPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0410\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\Prakt_17_WPF\\Prakt_17_WPF\\MainWindow.xaml",
+              "RelativeToolTip": "Prakt_17_WPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T15:41:32.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0410\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\Prakt_17_WPF\\Prakt_17_WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Prakt_17_WPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0410\u043B\u0433\u0430\u0440\u0438\u0442\u043C\u044B\\Prakt_17_WPF\\Prakt_17_WPF\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "Prakt_17_WPF\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:41:25.961Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
